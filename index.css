@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+}
+
+/* Whole section */
+
+.container {
+    border: 5px solid white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+/* Header Section */
+
+.header-section{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #5E51EE;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.inputNumber{
+    color: black;
+    border: 1px solid white;
+    width: 100px;
+    padding: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 30px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+   
+}
+
+h1{
+    font-size: 20px;
+}
+
+h2{
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    border: 1px solid black;
+    margin: 0;
+}
+
+button{
+    background-color:white;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    
+}
+
+/* Result Section */
+
+#length-result,
+#volume-result,
+#mass-result {
+    font-family:'Times New Roman', Times, serif;
+}
+
+.result-section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding:30px;
+    background-color: #EDEEEB;
+    
+}
+
+.result-card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result-card h2 {
+    color: #4a4e8a;
+    margin-bottom: 15px;
+    border: none;
+    font-weight: 500;
+    font-size: 20px;
+    margin: 0 auto;
+}
